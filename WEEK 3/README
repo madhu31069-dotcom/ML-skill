@@ -1,0 +1,87 @@
+Customer Churn Prediction Using Logistic Regression
+
+1. Project Overview
+
+This project predicts whether a telecom customer will leave the service (churn) using Machine Learning. Logistic Regression is used to train the model and predict customer churn based on customer details.
+
+2. Dataset
+
+Dataset Name: WA_Fn-UseC_-Telco-Customer-Churn.csv
+
+The dataset contains customer information such as:
+
+- Tenure
+- Monthly Charges
+- Total Charges
+- Contract
+- Internet Service
+- Churn
+
+Note: The uploaded "Mall_Customers.csv" is a different dataset and does not contain the columns required for this churn prediction code.
+
+3. Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Logistic Regression
+
+4. Project Workflow
+
+1. Import the required libraries.
+2. Load the dataset using Pandas.
+3. Select input features and the target variable.
+4. Handle missing values in the TotalCharges column.
+5. Convert categorical data into numerical values using One-Hot Encoding.
+6. Convert Churn values into numerical labels.
+7. Split the dataset into training and testing data.
+8. Scale the input features using StandardScaler.
+9. Train the Logistic Regression model.
+10. Predict customer churn.
+11. Evaluate the model using accuracy, classification report, and confusion matrix.
+
+5. Required Libraries
+
+Install the required libraries using the following command:
+
+pip install pandas numpy scikit-learn
+
+6. How to Run the Project
+
+1. Install Python on your computer.
+2. Install the required libraries.
+3. Place the dataset CSV file in the project folder.
+4. Save the Python code as "customer_churn.py".
+5. Run the program using:
+
+python customer_churn.py
+
+7. Model Evaluation
+
+The model performance is evaluated using the following metrics:
+
+- Accuracy Score: Measures the percentage of correct predictions.
+- Classification Report: Displays precision, recall, F1-score, and support.
+- Confusion Matrix: Shows the number of correct and incorrect predictions.
+
+8. Expected Output
+
+The program displays:
+
+- First five records of the dataset
+- Selected input features
+- Target variable
+- Missing values
+- Preprocessed dataset
+- Training and testing data shapes
+- Predicted customer churn values
+- Model accuracy
+- Classification report
+- Confusion matrix
+
+9. Conclusion
+
+This project demonstrates how Logistic Regression can be used to predict customer churn. Data preprocessing, categorical encoding, feature scaling, model training, and evaluation are performed using Python and Scikit-learn.
+
+The model can help identify customers who may leave a telecom service and support customer retention strategies.
